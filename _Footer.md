@@ -1,4 +1,3 @@
----
 <p align="center">
   <b>The Last Voyage</b> • <i>An Educational Space Adventure</i><br>
   Built with <b>Compose Multiplatform</b><br>
