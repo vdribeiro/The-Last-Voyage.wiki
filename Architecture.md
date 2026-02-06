@@ -4,17 +4,15 @@ Its design ensures that the business logic remains platform-agnostic with a stri
 ## Package Responsibilities
 
 ### core
-Low-level utilities that are agnostic of the business logic and should never depend on any other package.
+Utilities that are agnostic of the business logic and should never depend on any other package.
+* **audio**: Audio Player implementation.
 * **flow**: Coroutine dispatchers.
 * **locale**: Localization and date/time formatting.
-* **security**: Encryption, hashing, and UUID utilities.
-* **telemetry**: Logging and crash reporting.
-
-### infrastructure
-Manages communication with the underlying Operating System.
-* **audio**: Audio Player implementation.
+* **network**: Network observers.
 * **platform**: OS-specific APIs.
 * **resource**: Resource index.
+* **security**: Encryption, hashing, and UUID utilities.
+* **telemetry**: Logging and crash reporting.
 
 ### data
 Responsible for data persistence and retrieval.
