@@ -4,7 +4,7 @@ Its design ensures that the business logic remains platform-agnostic with a stri
 ## Package Responsibilities
 
 ### core
-Utilities that are agnostic of the business logic and should never depend on any other package.
+Business logic agnostic implementations.
 * **audio**: Audio Player implementation.
 * **flow**: Coroutine dispatchers.
 * **locale**: Localization and date/time formatting.
