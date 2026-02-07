@@ -8,7 +8,6 @@ Business logic agnostic implementations.
 * **audio**: Audio Player implementation.
 * **flow**: Coroutine dispatchers.
 * **locale**: Localization and date/time formatting.
-* **network**: Network observers.
 * **platform**: OS-specific APIs.
 * **resource**: Resource index.
 * **security**: Encryption, hashing, and UUID utilities.
