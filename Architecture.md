@@ -24,7 +24,6 @@ Responsible for data persistence and retrieval.
 ### domain
 Business rules and entities.
 * **cheats**: Easter eggs and secret command handling.
-* **command**: Command-bus pattern for decoupled communication.
 * **flag**: Feature flags.
 * **usecase**: Implementation of specific business workflows.
 
