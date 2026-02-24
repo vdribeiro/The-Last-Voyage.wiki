@@ -23,12 +23,13 @@ Responsible for data persistence and retrieval.
 
 ### domain
 Business rules and entities.
-* **cheats**: Easter eggs and secret command handling.
 * **flag**: Feature flags.
 * **usecase**: Implementation of specific business workflows.
 
 ### ui
 What the user interacts with.
+* **audio**: Audio player UI definition.
+* **cheats**: Easter eggs and secret command handling.
 * **lifecycle**: Platform-aware lifecycle observers.
 * **navigation**: Routing logic and navigation graph definitions.
 * **screen**: UI Composables and State management.
