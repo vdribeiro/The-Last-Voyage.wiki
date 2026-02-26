@@ -29,7 +29,7 @@ Business rules and entities.
 ### ui
 What the user interacts with.
 * **audio**: Audio player UI definition.
-* **cheats**: Easter eggs and secret command handling.
+* **cheats**: Easter eggs.
 * **lifecycle**: Platform-aware lifecycle observers.
 * **navigation**: Routing logic and navigation graph definitions.
 * **screen**: UI Composables and State management.
