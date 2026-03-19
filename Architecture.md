@@ -9,7 +9,6 @@ Business logic agnostic implementations.
 * **flow**: Coroutine dispatchers.
 * **locale**: Localization and date/time formatting.
 * **platform**: OS-specific APIs.
-* **resource**: Resource index.
 * **security**: Encryption, hashing, and UUID utilities.
 * **telemetry**: Logging and crash reporting.
 
@@ -18,6 +17,7 @@ Responsible for data persistence and retrieval.
 * **config**: User preferences and configurations.
 * **database**: SQLDelight implementations and drivers.
 * **http**: Ktor client configuration and network logic.
+* **resource**: Resource index.
 * **serializer**: JSON parsing and serialization.
 * **storage**: File system access.
 
